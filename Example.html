@@ -1,0 +1,25 @@
+<style>
+    div{ 
+        margin-top: 80px;
+        margin-left: 450px;
+        background-color: black;
+        width: 100px;
+        height: 100px;
+        transition: 10s;
+    }
+    .widthmax{
+        width: 500px;
+        height: 500px;
+    }
+</style>
+<div id="box"></div>
+<button onclick="change()" style="margin-left: 450px;">Change Color</button>
+<script>
+    var box=document.getElementById("box")
+    
+    function change() 
+    {
+        box.style.backgroundColor="green"
+        box.setAttribute("class","widthmax")
+    }
+</script>
